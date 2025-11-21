@@ -2,8 +2,16 @@
 43756C7061
 
 # Overview
-Program that looks for areas with insufficient security and returns them back.
+An implementable DAST program that constantly looks for areas with insufficient security 
+and reports them back.
 
 Can be used for identifying exploits, or finding areas in need of repair and improvement.
 
-Can be implemented as a class call into several systems, a terminal command, or executable.
+
+# Application
+For newer users, this can be implemented as a class call into several systems, a terminal 
+command, or executable.
+
+# Status
+The python files are currently being tested and are under review to make sure they are functional,
+however, I do plan to do this in rust as well as in C/C++.
