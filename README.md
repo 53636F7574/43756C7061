@@ -14,4 +14,4 @@ command, or executable.
 
 # Status
 The python files are currently being tested and are under review to make sure they are functional,
-however, I do plan to do this in rust as well as in C/C++.
+however, I do plan to do a version of this in rust as well as in C/C++ and possible java or javascript.
